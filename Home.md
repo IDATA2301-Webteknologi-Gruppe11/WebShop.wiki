@@ -27,6 +27,7 @@
 | What went well?  | What did not go so well?  | What will we do differently?  |
 |---|---|---|
 | Cooperation and brainstorming | Group contract should have included meeting schedule  | Take advantage of the classes we have at campus to have meetings and discuss ideas  |
+| Task | Task | Task |
 
 ## Sprint 2
 
