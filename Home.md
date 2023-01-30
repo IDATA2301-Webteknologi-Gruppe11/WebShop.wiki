@@ -1,4 +1,5 @@
 # Welcome to the WebShop wiki!
+Offical Wiki.
 
 # Samarbeidsavtale
 
