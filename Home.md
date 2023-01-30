@@ -50,7 +50,7 @@ Dersom et gruppemedlem ikke velger å forholde seg til disse grunnleggende regle
 
 ## Fonts
 
-Paragraphs holds 16-32px.
+Paragraphs holds 16-32px. <br>
 Titles holds 32+px.
 
 ## Colors
