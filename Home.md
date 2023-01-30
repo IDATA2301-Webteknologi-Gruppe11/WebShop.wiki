@@ -30,6 +30,14 @@
 | Agreeing on certain design principles |  |  |
 | Figma wirefrimes and mockups are early done |  |  |
 
+| Action item  | Person responsible  | Due date  |
+|---|---|---|
+| Create foundation-code for index  | Håvard Vestbø  | 30.01.2023  |
+| Create foundation-code for products  | Ole-Kristian Dvergsdal  | 30.01.2023  |
+| Create foundation-code for shopping cart  | Christian Rø  | 30.01.2023  |
+| Create foundation-code for profile  | Mikkel Stavelie  | 30.01.2023  |
+
+
 ## Sprint 2
 
 ## Sprint 3
