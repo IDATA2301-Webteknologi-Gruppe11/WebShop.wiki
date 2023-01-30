@@ -1,5 +1,4 @@
 # Welcome to the WebShop wiki!
-Content table
 
 # Cooperation agreement
 
