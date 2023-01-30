@@ -16,6 +16,10 @@
 
 # Sprint reports
 
+|  Date | 26.01.2023  |
+|---|---|
+|  Attendees |  Christian Rø |
+|  Topics |  Foundation |
 ## Sprint 1
 
 ## Sprint 2
