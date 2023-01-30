@@ -1,2 +1,8 @@
-# Welcome to the WebShop wiki!
+### Welcome to the WebShop wiki!
+
+###Guidelines
+
+##Colors
+
+##Fonts
 
