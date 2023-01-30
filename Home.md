@@ -45,13 +45,13 @@ Dersom et gruppemedlem ikke velger å forholde seg til disse grunnleggende regle
 * God innsats og samarbeidsvilje. Gjøre et arbeid man kan stå inne for.
 * Kommunisere godt på tvers av hverandres deloppgaver. Komme med tilbakemeldinger, både konstruktiv kritikk og ros.
 
-# Meeting minutes
-
 # Guidelines
 
 ## Fonts
 
 ## Colors
+
+# Meeting minutes
 
 # Sprint reports
 
