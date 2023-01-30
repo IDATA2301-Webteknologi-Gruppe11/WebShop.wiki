@@ -16,11 +16,18 @@
 
 # Sprint reports
 
+## Sprint 1
+
 |  Date | 26.01.2023  |
 |---|---|
-|  Attendees |  Christian Rø |
+|  Attendees |  Christian Rø, Mikkel Stavelie, Ole-Kristian Dvergsdal, Håvard Vestbø |
 |  Topics |  Foundation |
-## Sprint 1
+
+
+| What went well?  | What did not go so well?  | What will we do differently?  |
+|---|---|---|
+| * Cooperation and brainstorming
+* Agreeing on certain design principles  |   |   |
 
 ## Sprint 2
 
