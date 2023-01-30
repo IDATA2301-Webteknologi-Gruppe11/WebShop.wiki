@@ -1,8 +1,11 @@
 # Welcome to the WebShop wiki!
+Content table
 
-###Guidelines
 
-##Colors
 
-##Fonts
+# Guidelines
+
+## Fonts
+
+## Colors
 
