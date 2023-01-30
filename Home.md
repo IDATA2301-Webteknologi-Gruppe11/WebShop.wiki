@@ -4,6 +4,10 @@
 
 # Meeting minutes
 
+## 30.01.2023
+
+## (DATE)
+
 # Guidelines
 
 ## Fonts
