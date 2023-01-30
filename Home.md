@@ -2,21 +2,27 @@
 
 # Cooperation agreement
 
-Samarbeidsavtale webteknologi og applikasjonsutvikling
-Prosjektoppgave – gruppe 11
-Medlemmer
-•	Mikkel Stavelie
-•	Christian Bjerkenes Rø
-•	Ole Kristian Dvergsdal
-•	Håvard Hetland Vestbø
-Møtetidspunkt
-Mandag: 10:00
-Torsdag: 10:00
+### Medlemmer
+
+* Mikkel Stavelie
+* Christian Rø
+* Ole-Kristian Dvergsdal
+* Håvard Vestbø
+
+### Møtetidspunkt
+
+* Mandag: 10:00
+* Torsdag: 10:00
+<br>
 Andre møter vil bli varslet via Discord og holdes hovedsakelig fysisk, men medlemmer kan delta digitalt ved sykdom. Dette blir fastslått under grunnleggende regler.
-Formål
+
+### Formål
+
 Formålet med denne avtalen er sammen legge grunnelggende regler for samarbeid, samt drøfte hvilke ambisjoner vi på gruppen har. Et godt samarbeid er nødvendig for å levere en oppgave av høy kvalitet.
 Dersom et gruppemedlem ikke velger å forholde seg til disse grunnleggende reglene kan det resultere i advarsler. Ved 3 advarsler må gruppen selv vurdere konsekvesene ved å ha medlemmet på gruppen. 
-Roller og oppgavedelegering
+
+### Roller og oppgavedelegering
+
 Scrum master og koder: Håvard Vestbø – Koordinasjon av utviklingsteamet.
 Dokumentasjonsleder og koder: Christian Bjerkenes Rø – møtereferat (excel, google docs, etc..), innleveringer, deadlines, sprintrapporter.
 Koder: Mikkel Stavelie – frontend, sørge for å nå mål til riktig tid. 
