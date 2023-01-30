@@ -26,8 +26,7 @@
 
 | What went well?  | What did not go so well?  | What will we do differently?  |
 |---|---|---|
-| * Cooperation and brainstorming
-* Agreeing on certain design principles  |   |   |
+| * Cooperation and brainstorming * Agreeing on certain design principles  |   |   |
 
 ## Sprint 2
 
