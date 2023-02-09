@@ -62,9 +62,6 @@ https://paletton.com/#uid=13x0u0k++C08zUQu0XZ+jjX++07
 * Svart
 * Hvitt
 
-
-# Meeting minutes
-
 # Sprint reports
 
 ## Sprint 1
