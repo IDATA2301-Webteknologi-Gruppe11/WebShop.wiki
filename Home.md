@@ -49,11 +49,17 @@ Dersom et gruppemedlem ikke velger å forholde seg til disse grunnleggende regle
 # Guidelines
 
 ## Fonts
+Type: Sans serif
+Font: Poppins
 
-Paragraphs holds 16-32px. <br>
+Paragraphs holds 16-32px. Rem? <br>
 Titles holds 32+px.
 
 ## Colors
+* Lyseblå: #0067B8
+* Svart
+* Hvitt
+
 
 # Meeting minutes
 
