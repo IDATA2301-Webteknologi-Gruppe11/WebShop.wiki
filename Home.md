@@ -56,6 +56,8 @@ Paragraphs holds 16-32px. Rem? <br>
 Titles holds 32+px.
 
 ## Colors
+https://0to255.com/#0067B8
+https://paletton.com/#uid=13x0u0k++C08zUQu0XZ+jjX++07
 * Lyseblå: #0067B8
 * Svart
 * Hvitt
