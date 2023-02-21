@@ -62,6 +62,9 @@ https://paletton.com/#uid=13x0u0k++C08zUQu0XZ+jjX++07
 * Svart
 * Hvitt
 
+![Alt text](file:///C:/Users/chris/Download
+![ChrisNFT](https://user-images.githubusercontent.com/74419768/220316058-12dc3740-e4e7-4a0c-80d2-6aa2a6b3eea3.png)
+s/Notat_21._feb._2023_2.pdf "E/R-Diagram")
 
 ## __HTML-Structure__
 
