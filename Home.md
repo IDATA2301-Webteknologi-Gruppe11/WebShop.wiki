@@ -1,5 +1,5 @@
 # Welcome to the WebShop wiki!
-Offical Wiki.
+Official Wiki.
 
 # Samarbeidsavtale
 
@@ -8,7 +8,7 @@ Offical Wiki.
 * Mikkel Stavelie
 * Christian Rø
 * Ole-Kristian Dvergsdal
-* Håvard Vestbø
+* Håvard Hetland Vestbø
 
 ### Møtetidspunkt
 
@@ -24,7 +24,7 @@ Dersom et gruppemedlem ikke velger å forholde seg til disse grunnleggende regle
 
 ### Roller og oppgavedelegering
 
-* Scrum master og koder: Håvard Vestbø – Koordinasjon av utviklingsteamet.
+* Scrum master og koder: Håvard Hetland Vestbø – Koordinasjon av utviklingsteamet.
 * Dokumentasjonsleder og koder: Christian Bjerkenes Rø – møtereferat (excel, google docs, etc..), innleveringer, deadlines, sprintrapporter.
 * Koder: Mikkel Stavelie – frontend, sørge for å nå mål til riktig tid. 
 * Koder: Ole-Kristian Dvergsdal – backend, sørge for å nå mål til riktig tid. 
@@ -68,7 +68,7 @@ https://paletton.com/#uid=13x0u0k++C08zUQu0XZ+jjX++07
 
 |  Date | 26.01.2023  |
 |---|---|
-|  Attendees |  Christian Rø, Mikkel Stavelie, Ole-Kristian Dvergsdal, Håvard Vestbø |
+|  Attendees |  Christian Rø, Mikkel Stavelie, Ole-Kristian Dvergsdal, Håvard Hetland Vestbø |
 |  Topics |  Foundation |
 
 ### Discussion
