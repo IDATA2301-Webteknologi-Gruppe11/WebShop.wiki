@@ -62,9 +62,12 @@ https://paletton.com/#uid=13x0u0k++C08zUQu0XZ+jjX++07
 * Svart
 * Hvitt
 
-![Alt text](file:///C:/Users/chris/Download
-![ChrisNFT](https://user-images.githubusercontent.com/74419768/220316058-12dc3740-e4e7-4a0c-80d2-6aa2a6b3eea3.png)
-s/Notat_21._feb._2023_2.pdf "E/R-Diagram")
+## E/R-Diagram
+![ER diagram](https://user-images.githubusercontent.com/74419768/220318330-802b601e-40eb-4619-a3fe-f679e5010e75.jpg)
+
+
+## Use-case diagram
+![Use case diagram](https://user-images.githubusercontent.com/74419768/220317817-98b49f1b-ab1b-4fc7-b7b3-18bff1c3bf26.jpg)
 
 ## __HTML-Structure__
 
@@ -111,31 +114,6 @@ The cart holds all the added products as well as a summary of the total order.
 
 
 ## Sprint 2
-
-
-|  Date | 26.01.2023  |
-|---|---|
-|  Attendees |  Christian Rø, Mikkel Stavelie, Ole-Kristian Dvergsdal, Håvard Hetland Vestbø |
-|  Topics |  Foundation |
-
-### Discussion
-
-| What went well?  | What did not go so well?  | What will we do differently?  |
-|---|---|---|
-| Cooperation and brainstorming | Group contract should have included meeting schedule  | Take advantage of the classes we have at campus to have meetings and discuss ideas  |
-| Agreeing on certain design principles |  |  |
-| Figma wirefrimes and mockups are early done |  |  |
-
-### Action items
-
-| Action item  | Person responsible  | Due date  |
-|---|---|---|
-| Create foundation-code for index  | Håvard Vestbø  | 30.01.2023  |
-| Create foundation-code for products  | Ole-Kristian Dvergsdal  | 30.01.2023  |
-| Create foundation-code for shopping cart  | Christian Rø  | 30.01.2023  |
-| Create foundation-code for profile  | Mikkel Stavelie  | 30.01.2023  |
-
-
 
 ## Sprint 3
 
