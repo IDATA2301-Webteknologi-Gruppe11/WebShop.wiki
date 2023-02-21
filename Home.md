@@ -62,6 +62,24 @@ https://paletton.com/#uid=13x0u0k++C08zUQu0XZ+jjX++07
 * Svart
 * Hvitt
 
+
+## __HTML-Structure__
+
+**Header and footer: shared across all pages**
+
+The header holds the NAV-bar where the user can easily navigate between the different aspects of hte web-shop.
+The footer holds info about the page aswell as links to different social media.
+
+### Different pages:
+#### 1. Homepage
+The first page shown when opening the web-shop. Clear representation of what kind of shop it is.
+#### 2. Products
+The products page shows all the available products with information about each product.
+#### 3. Profile
+The profile page holds the users information such as name and e-mail. This page also allows the user to edit his password.
+#### 4. Cart
+The cart holds all the added products as well as a summary of the total order.
+
 # Sprint reports
 
 ## Sprint 1
