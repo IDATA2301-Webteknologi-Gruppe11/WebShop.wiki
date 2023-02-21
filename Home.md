@@ -52,8 +52,8 @@ Dersom et gruppemedlem ikke velger å forholde seg til disse grunnleggende regle
 Type: Sans serif
 Font: Poppins
 
-Paragraphs holds 16-32px. Rem? <br>
-Titles holds 32+px.
+Paragraphs holds 1-2rem <br>
+Titles holds 2+rem.
 
 ## Colors
 https://0to255.com/#0067B8
