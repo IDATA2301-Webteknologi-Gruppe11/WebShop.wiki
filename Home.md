@@ -115,6 +115,28 @@ The cart holds all the added products as well as a summary of the total order.
 
 ## Sprint 2
 
+|  Date | 22.02.2023  |
+|---|---|
+|  Attendees |  Christian Rø, Mikkel Stavelie, Ole-Kristian Dvergsdal, Håvard Hetland Vestbø |
+|  Topics |  Discover and expansion |
+
+### Discussion
+
+| What went well?  | What did not go so well?  | What will we do differently?  |
+|---|---|---|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+### Action items
+
+| Action item  | Person responsible  | Due date  |
+|---|---|---|
+|   | Håvard Vestbø  | 30.01.2023  |
+|   | Ole-Kristian Dvergsdal  | 30.01.2023  |
+|   | Christian Rø  | 30.01.2023  |
+|   | Mikkel Stavelie  | 30.01.2023  |
+
 ## Sprint 3
 
 
