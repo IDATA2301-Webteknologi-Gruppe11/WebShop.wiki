@@ -124,18 +124,19 @@ The cart holds all the added products as well as a summary of the total order.
 
 | What went well?  | What did not go so well?  | What will we do differently?  |
 |---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Creation of each HTML-skeletons | Few meetings | More meetings |
+| Design principles were agreed upon | Finish all issues | More detailed issues |
+| Made E/R diagram of database |  |  |
+| Made use-case diagram | | |
 
 ### Action items
 
 | Action item  | Person responsible  | Due date  |
 |---|---|---|
-|   | Håvard Vestbø  | 30.01.2023  |
-|   | Ole-Kristian Dvergsdal  | 30.01.2023  |
-|   | Christian Rø  | 30.01.2023  |
-|   | Mikkel Stavelie  | 30.01.2023  |
+| Expand frontend | Håvard Vestbø  | 22.02.2023  |
+| Create backend controllers and setup database  | Ole-Kristian Dvergsdal  | 22.02.2023  |
+| Expand frontend and add documentation  | Christian Rø  | 22.02.2023  |
+| Expond frontend, merge and validate all branches into main and update wiki | Mikkel Stavelie  | 22.02.2023  |
 
 ## Sprint 3
 
