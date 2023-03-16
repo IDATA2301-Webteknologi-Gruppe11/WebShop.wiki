@@ -63,11 +63,11 @@ https://paletton.com/#uid=13x0u0k++C08zUQu0XZ+jjX++07
 * Hvitt
 
 ## E/R-Diagram
-![ER diagram](https://user-images.githubusercontent.com/74419768/220318330-802b601e-40eb-4619-a3fe-f679e5010e75.jpg)
+![bilde](https://user-images.githubusercontent.com/99326286/225620562-eb66db26-8f55-447a-94f8-94ff20743351.png)
 
 
 ## Use-case diagram
-![Use case diagram](https://user-images.githubusercontent.com/74419768/220317817-98b49f1b-ab1b-4fc7-b7b3-18bff1c3bf26.jpg)
+![bilde](https://user-images.githubusercontent.com/99326286/225619469-9a2a88d4-5b09-4e1c-a575-3e423d8edf5b.png)
 
 ## __HTML-Structure__
 
