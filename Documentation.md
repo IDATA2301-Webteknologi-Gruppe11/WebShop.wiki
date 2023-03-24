@@ -1,5 +1,8 @@
 # Documentation
 
+## Figma Sketches
+![FigmaProflex](https://user-images.githubusercontent.com/101704813/227529727-83e847aa-d477-4922-9ca4-2d0eddd14244.png)
+
 ## E/R-Diagram
 ### Version 0.1
 ![bilde](https://user-images.githubusercontent.com/99326286/225620562-eb66db26-8f55-447a-94f8-94ff20743351.png)
