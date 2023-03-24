@@ -1,7 +1,7 @@
 # Welcome to the ProFlex wiki
 Official Wiki for the ProFlex webshop site.
 
-# Members
+## Members
 
 * Mikkel Stavelie
 * Christian Rø
