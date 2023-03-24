@@ -9,4 +9,9 @@ Official Wiki for the ProFlex webshop site.
 * Håvard Hetland Vestbø
 
 ## Table of Contents
-...
+
+* Design Guidelines
+* Documentation
+* Group Contract
+* Sprint Report
+*
