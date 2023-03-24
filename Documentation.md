@@ -3,15 +3,13 @@
 ## E/R-Diagram
 ### Version 0.1
 ![bilde](https://user-images.githubusercontent.com/99326286/225620562-eb66db26-8f55-447a-94f8-94ff20743351.png)
+### Version 1.1
+![bilde](https://user-images.githubusercontent.com/101704813/227527492-da4be131-ad0d-4b3f-b536-6576dec86543.png)
 
 
 ## Use-case diagram
 ### Version 1.0
 ![bilde](https://user-images.githubusercontent.com/99326286/225619469-9a2a88d4-5b09-4e1c-a575-3e423d8edf5b.png)
-
-### Version 1.1
-![bilde](https://user-images.githubusercontent.com/101704813/227527492-da4be131-ad0d-4b3f-b536-6576dec86543.png)
-
 
 ## __HTML-Structure__
 
