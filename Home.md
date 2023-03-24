@@ -1,13 +1,12 @@
-# Welcome to the WebShop wiki!
-Official Wiki.
+# Welcome to the ProFlex wiki
+Official Wiki for the ProFlex webshop site.
 
-
-## Table of Contents
-...
-
-# Medlemmer
+# Members
 
 * Mikkel Stavelie
 * Christian Rø
 * Ole-Kristian Dvergsdal
 * Håvard Hetland Vestbø
+
+## Table of Contents
+...
