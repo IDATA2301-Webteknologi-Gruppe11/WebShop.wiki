@@ -1,7 +1,7 @@
 # Documentation
 
 ## Figma Sketches
-![MainPageProFlex](https://user-images.githubusercontent.com/101704813/227530579-07854447-adc3-48ee-9eb1-1ad8cfb7d8a1.png)
+![MainPageProFlex](https://user-images.githubusercontent.com/101704813/227531061-11093670-9141-48f0-a0aa-ad8508df7b23.png)
 
 
 ## E/R-Diagram
