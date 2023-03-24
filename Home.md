@@ -1,6 +1,9 @@
 # Welcome to the WebShop wiki!
 Official Wiki.
 
+## Table of Contents
+...
+
 # Samarbeidsavtale
 
 ### Medlemmer
