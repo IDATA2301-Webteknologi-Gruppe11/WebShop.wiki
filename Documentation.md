@@ -6,22 +6,26 @@
 
 
 ## Use-case diagram
-### Version 0.1
+### Version 1.0
 ![bilde](https://user-images.githubusercontent.com/99326286/225619469-9a2a88d4-5b09-4e1c-a575-3e423d8edf5b.png)
+
+### Version 1.1
+![Database ER diagram](https://user-images.githubusercontent.com/101704813/227527492-da4be131-ad0d-4b3f-b536-6576dec86543.png)
+
 
 ## __HTML-Structure__
 
 **Header and footer: shared across all pages**
 
-The header holds the NAV-bar where the user can easily navigate between the different aspects of hte web-shop.
-The footer holds info about the page aswell as links to different social media.
+The header holds the NAV bar where the user can easily navigate between the different aspects of the webshop.
+The footer contains info about the page as well as links to different social media.
 
 ### Different pages:
 #### 1. Homepage
-The first page shown when opening the web-shop. Clear representation of what kind of shop it is.
+The first page shows when opening the webshop. Explicit representation of what kind of shop it is.
 #### 2. Products
 The products page shows all the available products with information about each product.
 #### 3. Profile
-The profile page holds the users information such as name and e-mail. This page also allows the user to edit his password.
+The profile page contains the user's information such as name and e-mail. This page also allows the user to edit his password.
 #### 4. Cart
-The cart holds all the added products as well as a summary of the total order.
+The cart holds all the added products and a summary of the total order.
