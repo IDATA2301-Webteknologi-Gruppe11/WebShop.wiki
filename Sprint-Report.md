@@ -51,3 +51,26 @@
 | Expond frontend, merge and validate all branches into main and update wiki | Mikkel Stavelie  | 22.02.2023  |
 
 ## Sprint 3
+
+|  Date | 02.05.2023  |
+|---|---|
+|  Attendees |  Christian Rø, Mikkel Stavelie, Ole-Kristian Dvergsdal, Håvard Hetland Vestbø |
+|  Topics |  Clean up |
+
+### Discussion
+
+| What went well?  | What did not go so well?  | What will we do differently?  |
+|---|---|---|
+| Setting up connection between webpage and database | Some merge conflicts | Better communication before pushing |
+| Set up functioning postman-tests |  |  |
+| Good documentation of code made cooperation easier |  |  |
+| Consitent testing made for easier error detection | | |
+
+### Action items
+
+| Action item  | Person responsible  | Due date  |
+|---|---|---|
+| Finish setting up media queries | Håvard Vestbø  | 15.05.2023  |
+| Set up enviroment file & resolve issues with database  | Ole-Kristian Dvergsdal  | 15.05.2023  |
+| Clean up wiki and documentation  | Christian Rø  | 15.05.2023  |
+| Finish missing postman & user-tests | Mikkel Stavelie  | 15.05.2023  |
