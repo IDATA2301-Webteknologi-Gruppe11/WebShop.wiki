@@ -86,7 +86,6 @@ The website will have a serious theme. It should be professional considering the
 ![ProflexAccountingSolutionLogo](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/45ebbbdf-36d1-424e-ba38-39700e754131)
 ![ProflexBPASolutionLogo](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/b19ad4b6-53bc-4a1a-8cce-1e0fb49a731a)
 ![ProflexFinancialAdvisorProLogo](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/a5579fae-7609-40e3-814b-228283966930)
-<img width="75" alt="proflexlogo" src="https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/a4897a41-7904-45a3-a831-10da4b2d1740">
 ![ProflexTaxSolutionLogo](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/54345220-79e8-4d62-a0d3-21a18683e1b9)
 ![testimonials1](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/211b0485-6f60-44f9-a072-376e46463958)
 ![testimonials2](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/b87af5e5-dfa1-4830-a17a-d73aa5ae92e9)
@@ -96,5 +95,6 @@ The website will have a serious theme. It should be professional considering the
 ## Sketches
 
 ![MainPageProFlex](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/2ac285af-ed29-4853-bc9b-46af4ee37627)
+<img width="894" alt="Skjermbilde 2023-05-30 kl  22 17 00" src="https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/05bf21ab-50a1-4d72-8213-6ede95bff6e4">
 
 
