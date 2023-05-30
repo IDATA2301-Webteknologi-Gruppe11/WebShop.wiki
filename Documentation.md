@@ -7,7 +7,7 @@
 
 
 
-## E/R-Diagram
+## Database schema
 ### Version 1.0
 ![bilde](https://user-images.githubusercontent.com/99326286/225620562-eb66db26-8f55-447a-94f8-94ff20743351.png)
 ### Version 1.1
