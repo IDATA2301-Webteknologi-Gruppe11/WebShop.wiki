@@ -1,5 +1,5 @@
 # Welcome to the ProFlex wiki
-Official Wiki for the ProFlex webshop site.
+Official Wiki for the ProFlex webshop site. Proflex is a software oriented shop made by 4 students at NTNU. This wiki shows how the project was planned, its design principles, and how the frontend and backend communicate.
 
 ## Members
 
