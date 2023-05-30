@@ -1,16 +1,16 @@
 # Design Guidelines
 
 ## Theme
-The website will have a serious theme. It should be professional considering the site delivers solutions to businesses. We can taken inspiration from both Apple and Microsoft in developing this application.
+The website will have a serious theme. It should be professional considering the site delivers solutions to businesses. Our design will be inspired by other successful tech websites following a serious them, such as Apple and Microsoft.
 
 ## Hierarchy and layout
 ### Hierarchy
-1. Hero section with statement. What are proflex and what do we deliver
-2. Our core values
-3. Featured products
-4. Customer feedback
-5. Products
-6. Shopping cart
+1. Hero section with statement. What are Proflex and what do we deliver.
+2. Our core values.
+3. Featured products.
+4. Customer feedback.
+5. Products.
+6. Shopping cart.
 7. Profile. Order history etc.
 8. Admin. Ability to change products, profiles etc.
 
