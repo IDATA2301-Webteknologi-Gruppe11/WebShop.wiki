@@ -58,20 +58,19 @@ The website will have a serious theme. It should be professional considering the
 ## Icons and Images
 * Images will mostly be icons for the webshop and products.
 * Testimonials will be AI-generated profile pictures.
-![google](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/e3d98f4f-3208-43df-bcb0-edfb0ac17aa0)
-![LegalSolutionsLogo](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/3f934cf1-eb7c-40d9-8600-2e281f3b043c)
-![microsoft](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/fc74f2dc-f829-4513-b98d-bd4568615083)
-![netflix](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/a3348c1f-89ea-46b1-840d-8290cc607de3)
-![OnlineSchedulingSoftwareLogo](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/9c1ef108-5623-479d-9b28-22796805cecf)
-![ProflexAccountingSolutionLogo](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/a510d9f1-2d6a-4d78-b761-3be4c90a9d16)
-![ProflexBPASolutionLogo](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/4e25c4c9-a190-4c92-a668-b06f27b69a7f)
-![ProflexFinancialAdvisorProLogo](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/586e63e4-8c28-4be0-9a29-f894e3b60bfc)
-<img width="75" alt="proflexlogo" src="https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/013bd2f3-012e-44e1-9aea-78a9ccaa4e13">
-![testimonials1](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/40fcd80c-e49d-43e4-b120-43c5d9ed9499)
-![ProflexTaxSolutionLogo](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/4a83955e-5271-411b-81f5-a61a23aa3d5f)
-![testimonials2](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/e58fcd74-e4d3-427e-8fad-427dafa1fd54)
-![testimonials3](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/dc563fae-c6c5-4a9c-8deb-7183a32560e5)
-
+![google](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/d76b065b-2e71-4246-af33-87fe5c982744)
+![LegalSolutionsLogo](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/f27161a0-3974-44dc-843e-bfd7b6da7b27)
+![microsoft](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/e17fc6fc-bd74-4eb2-b766-f42cc9b95ae8)
+![netflix](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/56674a4d-6be5-41be-8ad0-386e91d900db)
+![OnlineSchedulingSoftwareLogo](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/31a78f4b-a43c-43bd-ba1f-3ba3868a7f1e)
+![ProflexAccountingSolutionLogo](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/45ebbbdf-36d1-424e-ba38-39700e754131)
+![ProflexBPASolutionLogo](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/b19ad4b6-53bc-4a1a-8cce-1e0fb49a731a)
+![ProflexFinancialAdvisorProLogo](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/a5579fae-7609-40e3-814b-228283966930)
+<img width="75" alt="proflexlogo" src="https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/a4897a41-7904-45a3-a831-10da4b2d1740">
+![ProflexTaxSolutionLogo](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/54345220-79e8-4d62-a0d3-21a18683e1b9)
+![testimonials1](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/211b0485-6f60-44f9-a072-376e46463958)
+![testimonials2](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/b87af5e5-dfa1-4830-a17a-d73aa5ae92e9)
+![testimonials3](https://github.com/IDATA2301-Webteknologi-Gruppe11/WebShop/assets/101704813/6b7e0b33-3175-4d7c-ab06-6817aa87e7ce)
 
 
 ## Sketches
