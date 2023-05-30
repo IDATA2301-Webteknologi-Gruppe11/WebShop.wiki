@@ -71,9 +71,10 @@ The website will have a serious theme. It should be professional considering the
 ## Border Rounding
 * Borders should not be used extensively
 * Where border rounding is used, the radius should be very slight.
+* Border-radius: 2px
 
 ## Shadows
-* To keep the site professional shadows will not be used unless needed to highlight certain aspects.
+* To keep the site professional shadows will not be used unless needed to highlight certain aspects such as products.
 
 ## Icons and Images
 * Images will mostly be icons for the webshop and products.
