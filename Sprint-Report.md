@@ -45,10 +45,10 @@
 
 | Action item  | Person responsible  | Due date  |
 |---|---|---|
-| Expand frontend | Håvard Vestbø  | 22.02.2023  |
-| Create backend controllers and setup database  | Ole-Kristian Dvergsdal  | 22.02.2023  |
-| Expand frontend and add documentation  | Christian Rø  | 22.02.2023  |
-| Expond frontend, merge and validate all branches into main and update wiki | Mikkel Stavelie  | 22.02.2023  |
+| Expand frontend | Håvard Vestbø  | 08.03.2023  |
+| Create backend controllers and setup database  | Ole-Kristian Dvergsdal  | 08.03.2023  |
+| Expand frontend and add documentation  | Christian Rø  | 08.03.2023  |
+| Expond frontend, merge and validate all branches into main and update wiki | Mikkel Stavelie  | 08.03.2023  |
 
 
 ## Sprint 3
