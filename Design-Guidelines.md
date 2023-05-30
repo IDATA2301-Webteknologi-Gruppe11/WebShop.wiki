@@ -4,11 +4,11 @@
 The website will have a serious theme. It should be professional considering the site delivers solutions to businesses. We can taken inspiration from both Apple and Microsoft in developing this application.
 
 
-
-## Fonts
+## Fonts and typography
 * Main Font: Poppins
 * Type: Sans serif
-* Font size: because font sizes are dependant on each element, we have set different global variables for the common elements inside the globals.css file inside /static folder.
+* Font size: because font sizes depend on each element, we have set different global variables for the common elements inside the globals.css file inside /static folder.
+* Font weight: Standard or changed to normal, depending on visuals.
 
 ### Global font variables
 
@@ -18,13 +18,10 @@ The website will have a serious theme. It should be professional considering the
 * p--font-size: 2rem;
 
 
-
-
-
 ## Colors
 
 * Main colors (also defined in globals.css)
-    - Light-blue, white light black, grey and darker-grey.
+    - Lochmora-blue, white, grey, light black and dark grey.
 
 * Text: 
     - Light black: #43484D
@@ -58,3 +55,7 @@ The website will have a serious theme. It should be professional considering the
 
 ## Shadows
 * To keep the site professional shadows will not be used unless needed to highlight certain aspects.
+
+## Icons and Images
+* Images will mostly be icons for the webshop and products.
+* Testimonials will be AI-generated profile pictures.
