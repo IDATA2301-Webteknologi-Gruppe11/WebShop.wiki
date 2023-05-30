@@ -19,15 +19,15 @@
 
 | Action item  | Person responsible  | Due date  |
 |---|---|---|
-| Create foundation-code for index  | Håvard Vestbø  | 30.01.2023  |
-| Create foundation-code for products  | Ole-Kristian Dvergsdal  | 30.01.2023  |
-| Create foundation-code for shopping cart  | Christian Rø  | 30.01.2023  |
-| Create foundation-code for profile  | Mikkel Stavelie  | 30.01.2023  |
+| Create foundation-code for index  | Håvard Vestbø  | 28.02.2023  |
+| Create foundation-code for products  | Ole-Kristian Dvergsdal  | 28.02.2023  |
+| Create foundation-code for shopping cart  | Christian Rø  | 28.02.2023  |
+| Create foundation-code for profile  | Mikkel Stavelie  | 28.02.2023  |
 
 
 ## Sprint 2
 
-|  Date | 22.02.2023  |
+|  Date | 01.03.2023  |
 |---|---|
 |  Attendees |  Christian Rø, Mikkel Stavelie, Ole-Kristian Dvergsdal, Håvard Hetland Vestbø |
 |  Topics |  Discover and expansion |
@@ -45,15 +45,15 @@
 
 | Action item  | Person responsible  | Due date  |
 |---|---|---|
-| Expand frontend | Håvard Vestbø  | 08.03.2023  |
-| Create backend controllers and setup database  | Ole-Kristian Dvergsdal  | 08.03.2023  |
-| Expand frontend and add documentation  | Christian Rø  | 08.03.2023  |
-| Expond frontend, merge and validate all branches into main and update wiki | Mikkel Stavelie  | 08.03.2023  |
+| Expand frontend, help on backend | Håvard Vestbø  | 31.03.2023  |
+| Create backend controllers and setup database  | Ole-Kristian Dvergsdal  | 31.03.2023  |
+| Expand frontend and add documentation  | Christian Rø  | 31.03.2023  |
+| Expond frontend, merge and validate all branches into main and update wiki | Mikkel Stavelie  | 31.03.2023  |
 
 
 ## Sprint 3
 
-|  Date | 05.04.2023  |
+|  Date | 01.04.2023  |
 |---|---|
 |  Attendees |  Christian Rø, Mikkel Stavelie, Ole-Kristian Dvergsdal, Håvard Hetland Vestbø |
 |  Topics |  Finish the unfinished |
@@ -70,15 +70,15 @@
 
 | Action item  | Person responsible  | Due date  |
 |---|---|---|
-| Clean up icon and image placement. Finish header | Håvard Vestbø  | 17.04.2023  |
-| Work on creating/registering users  | Ole-Kristian Dvergsdal  | 17.04.2023  |
-| Add media queries and frontend work | Christian Rø  | 17.04.2023  |
-| Clean up frontend and fix minor frontend bugs | Mikkel Stavelie  | 17.04.2023  |
+| General frontend, design and uasbility | Håvard Vestbø  | 30.04.2023  |
+| Registering and login users  | Ole-Kristian Dvergsdal  | 30.04.2023  |
+| Media queries and frontend work | Christian Rø  | 30.04.2023  |
+| Clean up the frontend and fix minor frontend bugs | Mikkel Stavelie  | 30.04.2023  |
 
 
 ## Sprint 4
 
-|  Date | 02.05.2023  |
+|  Date | 01.05.2023  |
 |---|---|
 |  Attendees |  Christian Rø, Mikkel Stavelie, Ole-Kristian Dvergsdal, Håvard Hetland Vestbø |
 |  Topics |  Clean up |
@@ -88,15 +88,15 @@
 | What went well?  | What did not go so well?  | What will we do differently?  |
 |---|---|---|
 | Setting up connection between webpage and database | Some merge conflicts | Better communication before pushing |
-| Set up functioning postman-tests |  |  |
+| Set up functioning postman tests |  |  |
 | Good documentation of code made cooperation easier |  |  |
-| Consitent testing made for easier error detection | | |
+| Consistent testing made for easier error detection | | |
 
 ### Action items
 
 | Action item  | Person responsible  | Due date  |
 |---|---|---|
-| Finish setting up media queries | Håvard Vestbø  | 15.05.2023  |
-| Set up enviroment file & resolve issues with database  | Ole-Kristian Dvergsdal  | 15.05.2023  |
-| Clean up wiki and documentation  | Christian Rø  | 15.05.2023  |
-| Finish missing postman & user-tests | Mikkel Stavelie  | 15.05.2023  |
+| Finish the responsive design and add and edit styling to every page needed  | Håvard Vestbø  | 30.05.2023  |
+| Add extra features to the backend. Resolve issues with backend  | Ole-Kristian Dvergsdal  | 30.05.2023  |
+| Clean up wiki and documentation  | Christian Rø  | 30.05.2023  |
+| Finish missing postman & user-tests | Mikkel Stavelie  | 30.05.2023  |
