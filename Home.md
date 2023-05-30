@@ -14,4 +14,3 @@ Official Wiki for the ProFlex webshop site.
 * Documentation
 * Group Contract
 * Sprint Report
-*
