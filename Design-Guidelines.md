@@ -3,6 +3,26 @@
 ## Theme
 The website will have a serious theme. It should be professional considering the site delivers solutions to businesses. We can taken inspiration from both Apple and Microsoft in developing this application.
 
+## Hierarchy and layout
+### Hierarchy
+1. Hero section with statement. What are proflex and what do we deliver
+2. Our core values
+3. Featured products
+4. Customer feedback
+5. Products
+6. Shopping cart
+7. Profile. Order history etc.
+8. Admin. Ability to change products, profiles etc.
+
+### Layout
+* Navbar with ability to navigate between pages and search for items.
+* Index page with hero section on top, followed by core values, featured products and customer feedback.
+* Product page with all products. Every product will have a more detailed page where the user can add item to shopping cart.
+* About page explaining what proflex is about, and map of NTNU Ålseund.
+* Shoppingcart to view all products, and feature to add and remove them.
+* Profile, with login and register. When logged in you can further for to profile page and admin page (if user has admin).
+* Footer, explaining this is not a real webshop.
+
 
 ## Fonts and typography
 * Main Font: Poppins
