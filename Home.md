@@ -10,7 +10,7 @@ Official Wiki for the ProFlex webshop site.
 
 ## Table of Contents
 
-* Design Guidelines
-* Documentation
-* Group Contract
-* Sprint Report
+1. Design Guidelines
+2. Documentation
+3. Group Contract
+4. Sprint Report
