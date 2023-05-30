@@ -9,10 +9,24 @@ Main Font: Poppins
 Font size: ...
 
 ## Colors
-https://0to255.com/#0067B8
-https://paletton.com/#uid=13x0u0k++C08zUQu0XZ+jjX++07
-* Main color
-    - Blue: #0067B8
+
+ --main-color-black: #43484D;
+    --color-white: #ffffff;
+    --background-color-grey: #f5f5f5;
+    --background-color-white: #fffff;
+    --hero-section-color-blue: #2274A5;
+    --footer-color-dark-grey: #d9d9db;
+    --hyperlink-learn-more: #0067B8;
+    --product-new-label: #ffb900;
+    --button-blue: #2274A5;
+    --button-blue-hover: #0f6599;
+    --button-black: #43484D;
+    --button-black-hover: #65656a;
+    --alert-color: red;
+    --category-hover: #979fa6;
+
+* Main colors (defined in globals.css)
+    - Blue: 
 * Tints of main color
     - Dark Blue
     - Light Blue
