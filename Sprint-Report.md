@@ -50,7 +50,33 @@
 | Expand frontend and add documentation  | Christian Rø  | 22.02.2023  |
 | Expond frontend, merge and validate all branches into main and update wiki | Mikkel Stavelie  | 22.02.2023  |
 
+
 ## Sprint 3
+
+|  Date | 05.04.2023  |
+|---|---|
+|  Attendees |  Christian Rø, Mikkel Stavelie, Ole-Kristian Dvergsdal, Håvard Hetland Vestbø |
+|  Topics |  Finish the unfinished |
+
+### Discussion
+
+| What went well?  | What did not go so well?  | What will we do differently?  |
+|---|---|---|
+| Organized backend | Not good enough documentation | Add better doucmentation on backend-code |
+| Few merge conflicts on main |  |  |
+| Set final images and icons |  |  |
+
+### Action items
+
+| Action item  | Person responsible  | Due date  |
+|---|---|---|
+| Clean up icon and image placement. Finish header | Håvard Vestbø  | 17.04.2023  |
+| Work on creating/registering users  | Ole-Kristian Dvergsdal  | 17.04.2023  |
+| Add media queries and frontend work | Christian Rø  | 17.04.2023  |
+| Clean up frontend and fix minor frontend bugs | Mikkel Stavelie  | 17.04.2023  |
+
+
+## Sprint 4
 
 |  Date | 02.05.2023  |
 |---|---|
